@@ -58,8 +58,27 @@
 ---
 
 ## 🚀 My Projects:
-| Project Name  | Description  | Link |
-|--------------|--------------|------|
+
+### Personal projects
+| Project | What it does | Tech | Links |
+|---|---|---|---|
+| **ChoresNest** | All-in-one family organizer: shared chores, calendars, grocery lists, household expenses and notes. | React Native, TypeScript, Supabase | [Live](https://choresnest.com) · [Code](https://github.com/codinglover11/choresnest) |
+| **Linker Post** | LinkedIn content tool: AI topic research, post generation, a content calendar and scheduled auto-publishing. | TypeScript, AI, cron jobs | [Live](https://linkerpost.vercel.app) · [Code](https://github.com/codinglover11/Linker-Post) |
+| **MediDesk** | Hospital CRM for appointments and patients, with WhatsApp/SMS reminders and AI assistance. | Node.js, Express, Anthropic API, WhatsApp API | [Live](https://medi-desk-gules.vercel.app) · [Code](https://github.com/codinglover11/MediDesk) |
+| **JobRecruiter** | Runs Naukri and LinkedIn job searches via Apify, keeps run history and exports results to CSV. | React, Express, PostgreSQL, JWT | [Live](https://job-recruiter-lilac-psi.vercel.app) · [Code](https://github.com/codinglover11/JobRecruiter) |
+| **Coffee Shop API** | REST API with transactional order placement and server-side pricing. | Express 5, TypeScript, PostgreSQL | [Code](https://github.com/codinglover11/coffee-shop) |
+| **Occasion** | Event management platform for browsing vendors and sending enquiries. | React, Vite | [Code](https://github.com/codinglover11/Occasion) |
+
+### Work projects (private)
+| Project | What I did | Tech |
+|---|---|---|
+| **QA Scanner** | AI tool that finds bugs on websites. I built the context management that sends data to the LLM in chunks to cut token usage. | React, Node.js, Express, Supabase, Anthropic API |
+| **Krishna** | Admin portal for an AI chat app: app customization and control over which users can log in. | React, Node.js, Express, MongoDB, Prisma, JWT |
+| **Kedya** | Client web app with public/protected routing, an auth-aware 404 page and daily mood-rating logic. | React, TypeScript, Node.js, Express, PostgreSQL |
+
+🌐 **Portfolio:** [piyush98.netlify.app](https://piyush98.netlify.app/)
+
+--------------|--------------|------|
 | **QA Scanner** | An AI-powered tool that finds bugs in websites. I work on context management that sends the right data to the LLM in chunks to cut token usage. Built with React, Node.js, Express, Supabase, and the Anthropic API. | Private (company project) |
 | **Krishna** | An admin portal for an AI chat application where admins customize the app and control which users can log in. Built with React, Node.js, Express, MongoDB, Prisma, and JWT. | Private (company project) |
 | **Kedya** | A client web application with public and protected routing, an auth-aware 404 page, and daily mood-rating logic. Built with React, TypeScript, Node.js, Express, and PostgreSQL. | Private (client project) |
@@ -72,7 +91,7 @@
 ## 📬 How to Reach Me:
 📩 **Email**: [piyushtewani11@gmail.com](mailto:piyushtewani11@gmail.com)  
 👔 **LinkedIn**: [Piyush Tewani](https://www.linkedin.com/in/piyushtewani)  
-🐙 **GitHub**: [PiyushTewani](https://github.com/PiyushTewani)  
+🐙 **GitHub**: [codinglover11](https://github.com/codinglover11)  
 
 ---
 
